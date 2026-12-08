@@ -1,5 +1,5 @@
 :root {
-    --azul-oscuro: #082b63;
+    --azul-oscuro: #48f709;
     --azul-principal: #1457a6;
     --azul-claro: #eaf4ff;
     --turquesa: #13a8b5;
@@ -227,7 +227,7 @@ footer {
     padding: 12px 18px;
     border: 0;
     border-radius: 8px;
-    background: #1959a6;
+    background: #a6a119;
     color: #fff;
     font: inherit;
     font-weight: 600;
