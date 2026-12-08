@@ -1,0 +1,5 @@
+2026-12-05T18:18:07+00:00 | solicitud=97992b62e59e049f | etapa=recepcion | transcurrido_ms=57.2
+2026-12-05T18:18:07+00:00 | solicitud=97992b62e59e049f | etapa=validacion_correcta | transcurrido_ms=74.16
+2026-12-05T18:18:07+00:00 | solicitud=97992b62e59e049f | etapa=inicio_insercion | transcurrido_ms=77.64
+2026-12-05T18:18:07+00:00 | solicitud=97992b62e59e049f | INFO | Producto registrado correctamente
+2026-12-05T18:18:07+00:00 | solicitud=97992b62e59e049f | etapa=envio_redireccion | transcurrido_ms=101.66
