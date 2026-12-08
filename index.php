@@ -175,7 +175,7 @@ $estado = $_GET['estado'] ?? '';
                             <th>Cantidad</th>
                             <th>Estado</th>
                             <th>Fecha</th>
-                            <th>Acciones</th>
+                            
                         </tr>
                     </thead>
 
@@ -229,13 +229,7 @@ $estado = $_GET['estado'] ?? '';
                                     <?php echo $producto['fecharegistro']; ?>
                                 </td>
 
-                                <td>
-                                    <a href="eliminar.php?id=<?php echo $producto['id']; ?>"
-                                        class="btn-eliminar"
-                                        onclick="return confirm('¿Estás seguro de que deseas eliminar este producto?');">
-                                        Eliminar
-                                    </a>
-                                </td>
+                               
                             </tr>
                         <?php endforeach; ?>
                     </tbody>
